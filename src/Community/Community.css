@@ -1,0 +1,233 @@
+.community-section {
+  padding: 100px 20px;
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+  position: relative;
+  overflow: hidden;
+}
+
+.community-section::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background: url('data:image/svg+xml,<svg width="60" height="60" viewBox="0 0 60 60" xmlns="http://www.w3.org/2000/svg"><g fill="none" fill-rule="evenodd"><g fill="%23ffffff" fill-opacity="0.05"><circle cx="30" cy="30" r="2"/></g></svg>');
+  opacity: 0.5;
+}
+
+.community-container {
+  max-width: 1200px;
+  margin: 0 auto;
+  position: relative;
+  z-index: 1;
+}
+
+.community-content {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 60px;
+  align-items: center;
+}
+
+.community-text {
+  color: #ffffff;
+}
+
+.community-title {
+  font-size: 56px;
+  font-weight: 900;
+  color: #ffffff;
+  margin-bottom: 20px;
+  letter-spacing: -1.5px;
+  line-height: 1.1;
+}
+
+.community-subtitle {
+  font-size: 18px;
+  color: rgba(255, 255, 255, 0.95);
+  margin-bottom: 40px;
+  line-height: 1.6;
+}
+
+.community-benefits {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.benefit-item {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+  padding: 16px 20px;
+  background: rgba(255, 255, 255, 0.1);
+  backdrop-filter: blur(10px);
+  border-radius: 12px;
+  border: 1px solid rgba(255, 255, 255, 0.2);
+  transition: all 0.3s ease;
+}
+
+.benefit-item:hover {
+  background: rgba(255, 255, 255, 0.15);
+  transform: translateX(8px);
+}
+
+.benefit-item i {
+  font-size: 24px;
+  color: #fbbf24;
+  width: 24px;
+}
+
+.benefit-item span {
+  font-size: 16px;
+  font-weight: 600;
+  color: #ffffff;
+}
+
+.community-form-wrapper {
+  background: #ffffff;
+  padding: 50px;
+  border-radius: 24px;
+  box-shadow: 0 20px 60px rgba(0, 0, 0, 0.3);
+}
+
+.community-form {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.form-group {
+  position: relative;
+}
+
+.form-group i {
+  position: absolute;
+  left: 20px;
+  top: 50%;
+  transform: translateY(-50%);
+  color: #667eea;
+  font-size: 18px;
+}
+
+.form-group input {
+  width: 100%;
+  padding: 18px 20px 18px 55px;
+  border: 2px solid #e5e7eb;
+  border-radius: 12px;
+  font-size: 16px;
+  transition: all 0.3s ease;
+  font-family: inherit;
+}
+
+.form-group input:focus {
+  outline: none;
+  border-color: #667eea;
+  box-shadow: 0 0 0 3px rgba(102, 126, 234, 0.1);
+}
+
+.form-group input::placeholder {
+  color: #9ca3af;
+}
+
+.join-button {
+  padding: 18px 32px;
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+  color: #ffffff;
+  border: none;
+  border-radius: 12px;
+  font-size: 18px;
+  font-weight: 700;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 12px;
+  transition: all 0.3s ease;
+  margin-top: 10px;
+}
+
+.join-button:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 12px 30px rgba(102, 126, 234, 0.4);
+}
+
+.join-button i {
+  transition: transform 0.3s ease;
+}
+
+.join-button:hover i {
+  transform: translateX(4px);
+}
+
+/* Responsive */
+@media (max-width: 992px) {
+  .community-content {
+    grid-template-columns: 1fr;
+    gap: 40px;
+  }
+
+  .community-form-wrapper {
+    padding: 40px;
+  }
+}
+
+@media (max-width: 768px) {
+  .community-section {
+    padding: 60px 20px;
+  }
+
+  .community-title {
+    font-size: 40px;
+  }
+
+  .community-subtitle {
+    font-size: 16px;
+    margin-bottom: 30px;
+  }
+
+  .community-form-wrapper {
+    padding: 30px;
+  }
+
+  .benefit-item {
+    padding: 14px 18px;
+  }
+
+  .benefit-item i {
+    font-size: 20px;
+  }
+
+  .benefit-item span {
+    font-size: 15px;
+  }
+}
+
+@media (max-width: 480px) {
+  .community-section {
+    padding: 50px 20px;
+  }
+
+  .community-title {
+    font-size: 32px;
+  }
+
+  .community-subtitle {
+    font-size: 15px;
+  }
+
+  .community-form-wrapper {
+    padding: 24px;
+  }
+
+  .form-group input {
+    padding: 16px 18px 16px 50px;
+    font-size: 15px;
+  }
+
+  .join-button {
+    padding: 16px 24px;
+    font-size: 16px;
+  }
+} 
